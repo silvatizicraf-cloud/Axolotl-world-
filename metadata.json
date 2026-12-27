@@ -1,0 +1,8 @@
+{
+  "name": "Axolotl slow",
+  "description": "In juego para jugar con amigos,conectate y juega y cuida a tus ajolotes \nUn juego anti estrés hecho por Tiziano Agustín silva o tizicraf \nUn gran juego para relajarte\nDesde un web asta tu celular estará este juego para jugar y con solo avisar y tener en cuenta cosas para comentar al creador.\nPodrás tener las actividades de tu presentación tuyas para este gran acuario 🏺",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
